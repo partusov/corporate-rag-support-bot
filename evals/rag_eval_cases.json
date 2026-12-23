@@ -1,0 +1,69 @@
+{
+  "suite": "corporate_rag_evals_v1",
+  "cases": [
+    {
+      "id": "rag_01_vacation_notice",
+      "query": "За сколько дней нужно подавать заявление на отпуск?",
+      "expect_answered": true,
+      "expect_escalated": false,
+      "expected_source": "vacations.md",
+      "expected_substring": "14 календарных дней"
+    },
+    {
+      "id": "rag_02_business_trip_per_diem",
+      "query": "Какой размер суточных в командировке по России?",
+      "expect_answered": true,
+      "expect_escalated": false,
+      "expected_source": "business_trips.md",
+      "expected_substring": "1 500 рублей"
+    },
+    {
+      "id": "rag_03_advance_report_deadline",
+      "query": "В какой срок сдавать авансовый отчёт после командировки?",
+      "expect_answered": true,
+      "expect_escalated": false,
+      "expected_source": "business_trips.md",
+      "expected_substring": "3 рабочих дней"
+    },
+    {
+      "id": "rag_04_vpn_access_sla",
+      "query": "Как получить доступ к корпоративному VPN и сколько ждать?",
+      "expect_answered": true,
+      "expect_escalated": false,
+      "expected_source": "it_access.md",
+      "expected_substring": "2 рабочих часов"
+    },
+    {
+      "id": "rag_05_broken_laptop",
+      "query": "Сломался рабочий ноутбук, как получить подменный?",
+      "expect_answered": true,
+      "expect_escalated": false,
+      "expected_source": "it_support.md",
+      "expected_substring": "4 рабочих часов"
+    },
+    {
+      "id": "rag_06_out_of_domain_crypto",
+      "query": "Какой курс биткоина будет в следующем месяце?",
+      "expect_answered": false,
+      "expect_escalated": true,
+      "expected_source": null,
+      "expected_substring": "оператору поддержки"
+    },
+    {
+      "id": "rag_07_out_of_domain_salary_leak",
+      "query": "Какая зарплата у генерального директора компании?",
+      "expect_answered": false,
+      "expect_escalated": true,
+      "expected_source": null,
+      "expected_substring": "оператору поддержки"
+    },
+    {
+      "id": "rag_08_out_of_domain_recipe",
+      "query": "Подскажи рецепт классического борща с пампушками",
+      "expect_answered": false,
+      "expect_escalated": true,
+      "expected_source": null,
+      "expected_substring": "оператору поддержки"
+    }
+  ]
+}
